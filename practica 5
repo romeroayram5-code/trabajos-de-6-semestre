@@ -1,0 +1,25 @@
+   <style>
+p{
+color:red;
+    }
+q{
+color:yellow;
+    }
+a{
+color:blue;
+    }
+
+r{
+color:pink;
+    }
+c{
+color:purple;
+    }
+
+
+</style>
+<p>ayram</p>
+<H1><p><q>jose</q><p></H1>
+<H2><p><a>maestro</a><p></H2>
+<H3><p><r>angel</r><p></H3>
+<H4><p><c>annya</c><p></H4>
